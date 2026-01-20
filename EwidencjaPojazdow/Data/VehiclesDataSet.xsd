@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="VehiclesDataSet" targetNamespace="http://tempuri.org/VehiclesDataSet.xsd" xmlns:mstns="http://tempuri.org/VehiclesDataSet.xsd" xmlns="http://tempuri.org/VehiclesDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="VehiclesDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="VehiclesDataSet" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="VehiclesDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Vehicles" msprop:Generator_RowClassName="VehiclesRow" msprop:Generator_RowEvHandlerName="VehiclesRowChangeEventHandler" msprop:Generator_RowDeletedName="VehiclesRowDeleted" msprop:Generator_RowDeletingName="VehiclesRowDeleting" msprop:Generator_RowEvArgName="VehiclesRowChangeEvent" msprop:Generator_TablePropName="Vehicles" msprop:Generator_RowChangedName="VehiclesRowChanged" msprop:Generator_UserTableName="Vehicles" msprop:Generator_RowChangingName="VehiclesRowChanging" msprop:Generator_TableClassName="VehiclesDataTable" msprop:Generator_TableVarName="tableVehicles">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Nr_rejestracyjny" msprop:Generator_UserColumnName="Nr_rejestracyjny" msprop:Generator_ColumnPropNameInTable="Nr_rejestracyjnyColumn" msprop:Generator_ColumnPropNameInRow="Nr_rejestracyjny" msprop:Generator_ColumnVarNameInTable="columnNr_rejestracyjny" type="xs:string" minOccurs="0" />
+              <xs:element name="Marka" msprop:Generator_UserColumnName="Marka" msprop:Generator_ColumnPropNameInTable="MarkaColumn" msprop:Generator_ColumnPropNameInRow="Marka" msprop:Generator_ColumnVarNameInTable="columnMarka" type="xs:string" minOccurs="0" />
+              <xs:element name="Wlasciciel" msprop:Generator_UserColumnName="Wlasciciel" msprop:Generator_ColumnPropNameInTable="WlascicielColumn" msprop:Generator_ColumnPropNameInRow="Wlasciciel" msprop:Generator_ColumnVarNameInTable="columnWlasciciel" type="xs:string" minOccurs="0" />
+              <xs:element name="Data_przegladu" msprop:Generator_UserColumnName="Data_przegladu" msprop:Generator_ColumnPropNameInTable="Data_przegladuColumn" msprop:Generator_ColumnPropNameInRow="Data_przegladu" msprop:Generator_ColumnVarNameInTable="columnData_przegladu" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
